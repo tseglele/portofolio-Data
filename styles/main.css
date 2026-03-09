@@ -1,0 +1,199 @@
+.space{
+    display: flex;
+    justify-content: center;
+    margin: 0;
+    padding: 0;
+}
+.wrap{
+width: 240mm;
+height: fit-content;
+background-color: #ffe4c4 ;
+box-shadow: 5px 5px 5px #946846;
+padding: 50px;
+z-index: 1;
+}
+.hero{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding:50px;
+}
+
+
+.hero-image img {
+    width: 300px;
+    border-radius: 15px;
+    margin: 0;
+}
+
+
+.hero-text h1{
+    font-size: 50px;
+}
+
+.hero-text p {
+    font-size: 18px;
+    line-height: 1.6;
+    margin: 0;
+    max-width: 400px ;
+}
+#changeProfileBtn{
+    margin: 30px;
+    background-color: #ffe4c4;
+    color:#946846 ;
+    padding: 20px;
+    border-radius: 8px;
+    border-right:4px solid #946846; ;
+}
+.skills{
+    border: 4px solid #946846;
+    padding: 60px;
+    margin: 50px;
+    border-radius: 20px;
+}
+
+.skills h2{
+    font-size: 60px;
+    text-align: center;
+}
+
+.badges{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+}
+
+.bdg{
+    border: 2px solid #946846;
+    margin: 20px;
+    border-radius: 20px;
+    padding: 25px;
+    text-align: center;
+        cursor: pointer;
+}
+.bdg.selected{
+    background-color: #946846;
+    scale: 1;
+}
+
+#selectedSkillText{
+    font-size: 26px;
+    text-align: center;
+}
+/* INFO */
+.info{
+display: flex;
+gap:40px ;
+ padding: 60px;
+    margin: 50px;
+    border-radius: 10px;
+ border: 4px solid #946846;
+}
+
+.info-box{
+    flex: 1;
+    border-radius: 20px;
+
+}
+
+.info-box h2{
+    font-size: 26px;
+}
+
+.info-box ul{
+    font-size: 28px;
+    list-style: none;
+}
+.info-box li:marker{
+    font-size: 30px;
+}
+
+.projects {
+     border: 4px solid #946846;
+    padding: 60px;
+    margin: 50px;
+    border-radius: 10px;
+}
+
+.projects h2 {
+    font-size: 30px;
+    text-align: center;
+}
+
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.project-card {
+    position: relative;
+    border-radius: 12px;
+
+}
+
+.project-card img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+ .overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 100%;
+    border-radius: 12px;
+    background-color: #946846;
+    color: white;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+
+    opacity: 0;
+   
+}
+.project-card:hover .overlay {
+    opacity: 1;
+}
+
+/*.project-card h3 {}
+.project-card h3 {}/*/
+
+.contact{
+    border: 4px solid #946846;
+    padding:50px;
+    margin: 50px;
+    border-radius: 12px;
+}
+
+.contact h2{
+    text-align: center;
+    font-size: 50px;
+
+}
+.contact label{
+    display: block;
+    font-size: 18px;
+    font-weight: bold;
+}
+.contact input ,.contact textarea{
+    width: 100%;
+    padding: 12px;
+    font-size: 16px;
+}
+
+#sendEmailBtn{
+     margin: 30px;
+    background-color: #ffe4c4;
+    color:#946846 ;
+    padding: 20px;
+    border-radius: 8px;
+    border-right:4px solid #946846; ;
+    cursor: pointer;
+}

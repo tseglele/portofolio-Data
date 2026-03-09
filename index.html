@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title> My portfolio</title>
+
+        <link rel="stylesheet" href="styles/main.css">
+    </head>
+
+        <body>
+            <div class="space">
+            <div class="wrap">
+        <section class="hero">
+            <div class="hero-text">
+               <h1 id="nameProfile">Tabitha Glele</h1>
+              <h2 id="descProfile">    Data & IA</h2> 
+                    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Officiis consequatur assumenda amet eaque mollitia,
+                         magni sint blanditiis repellat nulla,
+                         tempora voluptatum, tempore voluptates odio! Voluptates, ratione. Nemo magnam necessitatibus odio? </p>
+                    <button id="changeProfileBtn"> Change Profile</button>
+            </div>
+            <div  class="hero-image">
+                <img id="imgProfile" src="images/profil.jpeg" alt="profil" >
+   
+            </div>
+        </section>
+
+        <section class="skills">
+            <h2>Skills</h2>
+
+            <div class="badges">
+                <span class="bdg">HTML</span>
+                <span class="bdg">CSS</span>
+                <span class="bdg">Javascript</span>
+                <span class="bdg">SQL</span>
+
+
+                <span class="bdg">Figma</span>
+                <span class="bdg">Git</span>
+                <span class="bdg"></span>
+                <span class="bdg">Agile</span>
+            <p id="selectedSkillText">Selected Skill : none</p>
+            </div>
+        </section>
+
+        <section class="info">
+       <!---   <h2>A propos de moi,</h2>--->
+            <div class="info-box" >
+                <h2>Hobbies</h2>
+                <ul>
+                    <li>Pâtisserie</li>
+                    <li>Voyages</li>
+                    <li>Musique</li>
+                </ul>
+                
+            </div >
+            <div class="info-box" >
+                <h2>Languages</h2>
+                 <ul>
+                     <li>Français</li>
+                    <li>Anglais</li>
+                    <li>Espagnol</li>
+                   
+                </ul>
+                
+            </div>
+        </section>
+        <section class="projects">
+            <h2>Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <img src="/images/projects/project1.jpeg" alt="project 1"> 
+                     <div class="overlay">
+                    <h3>project 1</h3>
+                    <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. </p>
+                    </div>  
+                </div>
+            <div class="project-card">
+                    <img src="/images/projects/project2.jpeg" alt="project 2"> 
+                           <div class="overlay">
+                    <h3>project 2</h3>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. </p>
+                    </div>  
+                </div>
+                <div class="project-card">
+                    <img src="/images/projects/project3.jpeg" alt="project 3"> 
+                       <div class="overlay">
+                    <h3>project 3</h3>
+                    <p> Lorem ipsum dolor sit amet, consectetur adipisicing elit. </p>
+                    </div>  
+                </div>
+            </div>
+
+        </section>
+        <section class="contact">
+            <h2>Contact me </h2>
+            <label>Subject</label>
+                <input id="subjectInputId" type="text"/>
+                <label> Message</label>
+                <textarea id="messageInputId" rows="5"></textarea>
+       <button id="sendEmailBtn">Send email</button>
+        </section>
+        </div>
+        </div>
+     
+       
+       <script src="script.js"></script>
+    </body>
+</html>
